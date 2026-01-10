@@ -25,6 +25,7 @@ function App() {
   },[password])
 
   useEffect(generatePassword,[length,numAllowed,scharAllowed]);
+  //The entire component renders first, DOM updates are committed, and then useEffect is executed.
 
   return (
     <div className='flex justify-center'>
